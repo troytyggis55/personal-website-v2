@@ -349,7 +349,24 @@ const fluidCtrl = ref(false)
     flex-direction: column;
     align-items: flex-end;
     gap: 0.15rem;
+    min-width: 0;
+    text-align: right;
+}
+
+.exp-company {
     flex-shrink: 0;
+}
+
+@media (max-width: 639px) {
+    .exp-row {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .exp-right {
+        align-items: flex-start;
+        text-align: left;
+    }
 }
 
 .exp-period {
